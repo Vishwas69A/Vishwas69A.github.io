@@ -1,46 +1,46 @@
 # Vishwas A | Electronics & Communication Engineer
 
-[cite_start]Final-year ECE undergraduate at **MS Ramaiah University of Applied Sciences** with a focus on **Embedded Systems** and **VLSI Fundamentals**[cite: 40, 43, 47]. [cite_start]I specialize in designing and testing integrated hardware-software solutions, ranging from robotic control systems to wireless communication[cite: 43, 44].
+Final-year ECE undergraduate at **MS Ramaiah University of Applied Sciences** with a focus on **Embedded Systems** and **VLSI Fundamentals**. I specialize in designing and testing integrated hardware-software solutions, ranging from robotic control systems to wireless communication.
 
 ---
 
 ## 🛠 Technical Expertise
 
 ### **Core Competencies**
-* [cite_start]**Programming:** C and C++ with a strong foundation in Data Structures & Algorithms (DSA)[cite: 56, 57].
-* [cite_start]**Embedded Ecosystems:** Hands-on experience with **Teensy 4.1**, **ESP32**, **Arduino**, and **PIC Microcontrollers**.
-* [cite_start]**Digital Design:** VLSI fundamentals, Finite State Machines (FSMs), and FPGA basics[cite: 58].
+* **Programming:** C and C++ with a strong foundation in Data Structures & Algorithms (DSA).
+* **Embedded Ecosystems:** Hands-on experience with **Teensy 4.1**, **ESP32**, **Arduino**, and **PIC Microcontrollers**.
+* **Digital Design:** VLSI fundamentals, Finite State Machines (FSMs), and FPGA basics.
 
 ### **Tools & Platforms**
-* [cite_start]**Development:** VS Code, Arduino IDE, and Xilinx[cite: 58].
-* [cite_start]**Simulation:** Proteus for circuit analysis[cite: 58].
-* [cite_start]**Electronics:** V-Dipole antenna design and radiation pattern analysis[cite: 69].
+* **Development:** VS Code, Arduino IDE, and Xilinx.
+* **Simulation:** Proteus for circuit analysis.
+* **Electronics:** V-Dipole antenna design and radiation pattern analysis.
 
 ---
 
 ## 🚀 Key Projects
 
 ### **1. Lower Limb Exoskeleton Control System**
-* [cite_start]**Overview:** Designed a microcontroller-based system focused on sensor-driven actuator coordination for rehabilitation[cite: 66].
-* **Experience:** Developed during a 3-month internship at **Morolot Pvt. [cite_start]Ltd.**[cite: 71].
+* **Overview:** Designed a microcontroller-based system focused on sensor-driven actuator coordination for rehabilitation.
+* **Experience:** Developed during a 3-month internship at **Morolot Pvt. Ltd.**.
 
 ### **2. ESP32 Morse Code Communication**
-* **Overview:** Built a wireless peer-to-peer system featuring real-time encoding/decoding logic[cite: 67].
+* **Overview:** Built a wireless peer-to-peer system featuring real-time encoding/decoding logic.
 
 ### **3. Dot Matrix Scroller**
-* [cite_start]**Overview:** Implemented optimized scrolling displays using precise timing and control logic on Arduino/PIC platforms[cite: 68].
+* **Overview:** Implemented optimized scrolling displays using precise timing and control logic on Arduino/PIC platforms.
 
 ---
 
 ## 🎓 Academic & Industry Exposure
-* **Current Education:** B.Tech in ECE | [cite_start]**CGPA: 8.3**[cite: 48, 49].
-* **Industry Training:** Military communication systems exposure at **Bharat Electronics Limited (BEL)**[cite: 72].
-* [cite_start]**VLSI Certification:** Specialized training in HDL, FSMs, and FPGA basics[cite: 73].
-* [cite_start]**Leadership:** Core Member of **Circuitopia** (Electronics Club), organizing technical workshops and hands-on sessions[cite: 75].
+* **Current Education:** B.Tech in ECE | **CGPA: 8.3**.
+* **Industry Training:** Military communication systems exposure at **Bharat Electronics Limited (BEL)**.
+* **VLSI Certification:** Specialized training in HDL, FSMs, and FPGA basics.
+* **Leadership:** Core Member of **Circuitopia** (Electronics Club), organizing technical workshops and hands-on sessions.
 
 ---
 
 ## 📬 Connect with Me
-* **Email:** vishwas69a@gmail.com [cite: 41]
-* [cite_start]**Location:** Bengaluru, Karnataka [cite: 41]
-* [cite_start]**LinkedIn:** [Insert your profile link here] [cite: 41]
+* **Email:** vishwas69a@gmail.com 
+* **Location:** Bengaluru, Karnataka 
+* **LinkedIn:** https://www.linkedin.com/in/vishwas-a-90a987383?utm_source=share&utm_campaign=share_via&utm_content=profile&utm_medium=android_app
